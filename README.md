@@ -1,17 +1,21 @@
-# ecommerce_app
+# E-Commerce App 🛒
 
-E-Commerce App
+A full-featured Flutter E-Commerce mobile app with Firebase backend.
 
-## Getting Started
+## Features
+- Email & Password Authentication (Firebase)
+- Product Listing Screen
+- Add to Cart functionality
+- Orders Screen
+- Mock Payment System
+- Clean and responsive UI
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter & Dart
+- Firebase Authentication
+- Firebase Firestore
+- Provider (State Management)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Built by
+MJ — Flutter Developer with internship experience
+GitHub: https://github.com/MJ-0324-2006
